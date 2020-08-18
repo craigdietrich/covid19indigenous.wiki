@@ -1,7 +1,7 @@
 ## SETUP LAPTOP
-1. This step, and parts of the next step (INSTALL XAMPP) require an internet connection
-2, Follow the on-screen instructions to setup Windows. 
-3. It will ask for an existing Microsoft Account or to create one; I don't think there's a way around having to enter this. Later on, once the computer is setup, you can visit the Account Settings and "convert to local account" to decouple the computer from the Microsoft Account.
+1. This step, and parts of the next step (INSTALL XAMPP), require an internet connection
+2, Follow the on-screen instructions to setup Windows 
+3. It will ask for an existing Microsoft Account or to create one; I don't think there's a way around having to enter this. Later on, once the computer is setup, you can visit the Account Settings and "convert to local account" to decouple the computer from the Microsoft Account. In this same area the password can be removed so that the computer can be logged in to without a password.
 
 ## INSTALL XAMPP
 1. Open Microsoft Edge, google search for "XAMPP" .. click the first result
