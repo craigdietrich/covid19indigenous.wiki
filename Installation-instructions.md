@@ -15,10 +15,10 @@
 12. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will bring up the Xampp info page
 13. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
 
-## SETUP ROUTER
+## SETUP WRT56GL ROUTER
 1. Connect to the router (it'll be an open network named "linksys")
 2. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
-3. Click on Administration > Firmmware Upgrade, then choose the firmware upgrade file () to upload into the system
+3. Click on Administration > Firmmware Upgrade, then choose the firmware upgrade file from the USB drive () to upload into the system
 4. Click Update and the system will install the new firmware and reset, which will take about a minute
-5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (named "Tomato")
+5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
 6. Click on Administration and enter this in the "dnsmasq" big text box:
