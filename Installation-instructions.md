@@ -1,0 +1,24 @@
+## INSTALL XAMPP
+1. Open Microsoft Edge, google search for "XAMPP" .. click the first result
+2. On the XAMPP page, click the "XAMPP for Windows" download -- let automatically download
+3. Windows won't let the app install on its own, due to the default "S mode" .. follow the on-screen instructions
+   to download the S mode app from the Microsoft Store .. once it is downloaded, S mode will be turned off 
+4. Back in Microsoft Edge, then click on the upper-right menu, then Downloads .. double click on the XAMPP download
+5. Follow the XAMPP installer instructions
+6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
+   and public) then click "Allow Access"
+7. Once installed, XAMPP will automatically open its control panel .. go ahead and close this
+8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "C:/" -> "xampp"
+9. Right-click on "xampp_control.exe" and click "Run as administrator" .. this will re-open the control panel in administrator mode
+10. Click the checkboxes on next to Apache and MySQL to run as a service (there will be red x's .. click these to green checks)
+11. Close the control panel and restart windows
+12. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will bring up the Xampp info page
+13. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
+
+## SETUP ROUTER
+1. Connect to the router (it'll be an open network named "linksys")
+2. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
+3. Click on Administration > Firmmware Upgrade, then choose the firmware upgrade file () to upload into the system
+4. Click Update and the system will install the new firmware and reset, which will take about a minute
+5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (named "Tomato")
+6. Click on Administration and enter this in the "dnsmasq" big text box:
