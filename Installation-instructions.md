@@ -1,5 +1,5 @@
 ## SETUP LAPTOP
-1. This step, and parts of the next step (INSTALL XAMPP), require an internet connection
+1. This step, and parts of the rest of the installation instructions, require an internet connection
 2, Follow the on-screen instructions to setup Windows 
 3. It will ask for an existing Microsoft Account or to create one; I don't think there's a way around having to enter this. Later on, once the computer is setup, you can visit the Account Settings and "convert to local account" to decouple the computer from the Microsoft Account. In this same area the password can be removed so that the computer can be logged in to without a password.
 
@@ -24,13 +24,14 @@
 1. 
 
 ## SETUP WRT56GL ROUTER
-1. Connect to the router (it'll be an open network named "linksys")
-2. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
-3. Click on Administration > Firmware Upgrade, then choose the firmware upgrade file from the USB drive () to upload into the system
-4. Click Update and the system will install the new firmware and reset, which will take about a minute
-5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
-6. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
-7. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
+1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download)
+2. Connect to the router (it'll be an open network named "linksys")
+3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
+4. Click on Administration > Firmware Upgrade, then choose the firmware file (from step 1) to upload into the system
+5. Click Update and the system will install the new firmware and reset, which will take about a minute
+6. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
+7. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
+8. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
 `local-ttl=1`   
 `address=/survey.ca/192.168.1.138`   
-8. Click save then open up a new browser window .. you should see the questionnaire load!
+9. Click save then open up a new browser window .. you should see the questionnaire load!
