@@ -26,6 +26,6 @@
 5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
 6. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
 7. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
-`local-ttl=1'  
-'address=/survey.ca/192.168.1.138`
+`local-ttl=1`   
+`address=/survey.ca/192.168.1.138`   
 8. Click save then open up a new browser window .. you should see the questionnaire load!
