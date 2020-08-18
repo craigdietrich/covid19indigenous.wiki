@@ -33,6 +33,7 @@
 4. Click on Administration > Firmware Upgrade, then choose the firmware file (from step 1) to upload into the system
 5. Click Update and the system will install the new firmware and reset, which will take about a minute
 6. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
+7. Click "Basic" > "Network" and at the bottom change the "SSID" to "covid19indigenous" and "security" to "disabled"
 7. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
 8. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
 `local-ttl=1`   
