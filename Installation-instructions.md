@@ -22,3 +22,6 @@
 4. Click Update and the system will install the new firmware and reset, which will take about a minute
 5. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
 6. Click on Administration and enter this in the "dnsmasq" big text box:
+
+## INSTALL QUESTIONNAIRE SOFTWARE
+1. 
