@@ -21,7 +21,10 @@
 13. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
-1. 
+1. Open up an Explorer window then in the left-side menu click "This computer" .. then click on "C:\" then "xampp"
+2. Inside the "xampp" folder will be a "htdocs" folder, open this up then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and a file, "index.php"
+3. Right-click the "uploads" folder and click "Create shortcut", then copy then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder should you want to get to uploads media later on)
+4. In Chrome, open a tab and enter "localhost" as the URL .. you should see the questionnaire load!
 
 ## SETUP WRT56GL ROUTER
 1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download)
@@ -35,3 +38,8 @@
 `local-ttl=1`   
 `address=/survey.ca/192.168.1.138`   
 9. Click save then open up a new browser window .. you should see the questionnaire load!
+
+## CONNECTING OTHER DEVICES
+1. Now, with everything setup, any device, such as a tablet or phone can connect to the questionnaire
+2. In the device, head to network settings and find the "covid19indigenous" router in the list, and connect
+3. Once connected, in the device's web browser, enter "survey.ca" and the questionnaire will load!
