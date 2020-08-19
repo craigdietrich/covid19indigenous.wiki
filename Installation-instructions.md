@@ -13,7 +13,7 @@
 6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
    and public) then click "Allow Access"
 7. Once installed, XAMPP will automatically open its control panel .. go ahead and close this
-8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "C:\" -> "xampp"
+8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "C:\\" -> "xampp"
 9. Right-click on "xampp_control.exe" and click "Run as administrator" .. this will re-open the control panel in administrator mode
 10. Click the checkboxes on next to Apache and MySQL to run as a service (there will be red x's .. click these to green checks)
 11. Close the control panel and restart windows
