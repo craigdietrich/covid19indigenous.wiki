@@ -30,7 +30,7 @@
 1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download)
 2. Connect to the router (it'll be an open network named "linksys")
 3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
-4. Click on Administration > Firmware Upgrade, then choose the firmware file (from step 1) to upload into the system
+4. Click on "Administration" > "Firmware Upgrade", then choose the firmware file (from step 1) to upload into the system
 5. Click Update and the system will install the new firmware and reset, which will take about a minute
 6. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
 7. Click "Basic" > "Network" and at the bottom change the "SSID" to "covid19indigenous" and "security" to "disabled"
@@ -38,7 +38,7 @@
 8. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
 `local-ttl=1`   
 `address=/survey.ca/192.168.1.138`   
-9. Click save then open up a new browser window .. you should see the questionnaire load!
+9. Click save then open up a new browser window .. enter "survey.ca" as the URL and you should see the questionnaire load!
 
 ## CONNECTING OTHER DEVICES
 1. Now, with everything setup, any device, such as a tablet or phone can connect to the questionnaire
