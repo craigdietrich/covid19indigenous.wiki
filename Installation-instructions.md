@@ -13,16 +13,16 @@
 6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
    and public) then click "Allow Access"
 7. Once installed, XAMPP will automatically open its control panel .. go ahead and close this
-8. CHANGE UPLOAD LIMIT
-9. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "Local Disk (C:\\)" -> "xampp"
-10. Right-click on "xampp_control.exe" and click "Run as administrator" .. this will re-open the control panel in administrator mode
+8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "Local Disk (C:)" -> "xampp"
+9. Click to open the "php" folder, then find and open "php.ini" (it should open in Notepad) .. Enter "Ctrl-F" (find) and search for "post_max_size" which will be on a line on its own and should have a default value of "post_max_size=8M" .. change this to "post_max_size=256M" .. then, do the same for "upload_max_filesize" changing its value to "upload_max_filesize=256M" .. save the file and close
+10. Back in the Explorer window, go back one folder (to the "xampp" folder) then right-click on "xampp_control.exe" and click "Run as administrator" .. this will re-open the control panel in administrator mode
 11. Click the checkboxes next to Apache and MySQL to run as a service (there will be red x's .. click these to green checkmarks)
 12. Close the control panel and restart windows
 13. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will bring up the Xampp info page
 14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
-1. Open up an Explorer window then in the left-side menu click "This PC" > "Local Disk (C:\\)" > "xampp"
+1. Open up an Explorer window then in the left-side menu click "This PC" > "Local Disk (C:)" > "xampp"
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and a file, "index.php"
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
 4. In Chrome, open a tab and enter "localhost" as the URL .. you should see the questionnaire load!
