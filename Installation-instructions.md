@@ -23,7 +23,7 @@
 ## INSTALL QUESTIONNAIRE SOFTWARE
 1. Open up an Explorer window then in the left-side menu click "This PC" > "C:\\" > "xampp"
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and a file, "index.php"
-3. Right-click the "uploads" folder and click "Create shortcut", then copy then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder should you want to get to uploads media later on)
+3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
 4. In Chrome, open a tab and enter "localhost" as the URL .. you should see the questionnaire load!
 
 ## SETUP WRT56GL ROUTER
