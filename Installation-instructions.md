@@ -5,6 +5,7 @@
 3. It will ask for an existing Microsoft Account or to create one; I don't think there's a way around having to enter this. Later on, once the computer is setup, you can visit the Account Settings and "convert to local account" to decouple the computer from the Microsoft Account. In this same area the password can be removed so that the computer can be logged in to without a password.
 
 ## INSTALL XAMPP
+### Goal: install a webserver on the laptop
 1. Open Microsoft Edge, google search for "XAMPP" .. click the first result
 2. On the XAMPP page, click the "XAMPP for Windows" download -- let automatically download
 3. Windows won't let the app install on its own, due to the default "S mode" .. follow the on-screen instructions
