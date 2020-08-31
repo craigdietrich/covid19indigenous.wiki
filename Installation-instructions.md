@@ -24,12 +24,14 @@
 14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
+### Goal: Install the Questionnaire software such that it is available at "localhost" in the web browser
 1. Open up an Explorer window then in the left-side menu click "This PC" > "Local Disk (C:)" > "xampp"
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and a file, "index.php"
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
-4. In Chrome, open a tab and enter "localhost" as the URL .. you should see the questionnaire load!
+4. In Chrome, open a tab and enter "localhost" as the URL .. you should see the questionnaire load! 
 
 ## SETUP WRT56GL ROUTER
+### Configure the router so that any connected device can enter "survey.ca" into their web browser and it will bring up the Questionnaire
 1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download)
 2. Connect to the router (it'll be an open network named "linksys")
 3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel
