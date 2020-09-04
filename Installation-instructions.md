@@ -49,3 +49,6 @@
 1. Now, with everything setup, any device, such as a tablet or phone can connect to the questionnaire
 2. In the device, head to network settings and find the "covid19indigenous" router in the list, and connect
 3. Once connected, in the device's web browser, enter "survey.ca" and the questionnaire will load!
+  
+## Accessing the Dashboard  
+1. Simply head to this URL in your browser: [http://localhost/dashboard/pages](http://localhost/dashboard/pages)
