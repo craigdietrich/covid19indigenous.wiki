@@ -9,8 +9,8 @@
 1. Open Microsoft Edge, google search for "XAMPP" .. click the first result
 2. On the XAMPP page, click the "XAMPP for Windows" download -- let automatically download
 3. Windows won't let the app install on its own, due to the default "S mode" .. follow the on-screen instructions
-   to download the S mode app from the Microsoft Store .. once it is downloaded, S mode will be turned off 
-4. Back in Microsoft Edge, then click on the upper-right menu, then Downloads .. double click on the XAMPP download
+   to download the disable S mode app from the Microsoft Store .. once it is downloaded, S mode will be turned off 
+4. Back in Microsoft Edge, click on Edge's upper-right menu, then Downloads .. double click on the XAMPP download
 5. Follow the XAMPP installer instructions
 6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
    and public) then click "Allow Access"
@@ -18,10 +18,10 @@
 8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "Local Disk (C:)" -> "xampp"
 9. Click to open the "php" folder, then find and open "php.ini" (it should open in Notepad) .. Enter "Ctrl-F" (find) and search for "post_max_size" which will be on a line on its own and should have a default value of "post_max_size=8M" .. change this to "post_max_size=256M" .. then, do the same for "upload_max_filesize" changing its value to "upload_max_filesize=256M" .. save the file and close
 10. Back in the Explorer window, go back one folder (to the "xampp" folder) then right-click on "xampp_control.exe" and click "Run as administrator" .. this will re-open the control panel in administrator mode
-11. Click the checkboxes next to Apache and MySQL to run as a service (there will be red x's .. click these to green checkmarks)
+11. With administrator mode active, there will be checkboxes on the far left that can be clicked on (green) and off (red), to run their programs as services ... click the checkboxes next to Apache and MySQL to ON (run as a service)
 12. Close the control panel and restart windows
-13. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will bring up the Xampp info page
-14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download, and set as the default browser.
+13. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will now bring up the Xampp info page (if it doesn't, it means that Apache and MySQL aren't running as a service from the previous steps)
+14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download it, and set it as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
 ### Goal: Install the Questionnaire software such that it is available at "localhost" in the web browser
