@@ -24,13 +24,13 @@
 14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download it, and set it as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
-### Goal: Install the Questionnaire software such that it is available at "localhost" in the web browser
+### Goal: Install the Questionnaire software so that it is available at "localhost" in the web browser
 1. Open up an Explorer window then in the left-side menu click "This PC" > "Local Disk (C:)" > "xampp"
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and two files, "index.php" and "covid19indigenous.sql"
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
-4. In Chrome, head to http://localhost/dashboard, then click on "phpMyAdmin"
+4. In Chrome, head to http://localhost/dashboard, to open the Xampp Dashboard, then click on "phpMyAdmin"
 5. In phpMyAdmin, click the "Databases" tab, then create a new database named "covid19indigenous"
-6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (to open a file) and select "covid19indigenous.sql" from the USB drive ... then click "Go" at the bottom of the page, this will load the database structure, which you will see on the left
+6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder (or the USB drive) ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
 7. In Chrome, open a new tab and enter "localhost" as the URL .. you should see the questionnaire load! 
 
 ## SETUP WRT56GL ROUTER
@@ -49,10 +49,12 @@
 9. Click save then open up a new browser window .. enter "survey.ca" as the URL and you should see the questionnaire load!
 
 ## CONNECTING OTHER DEVICES
+### Any device can connect to the router and enter "survey.ca" to take the questionnaire
 1. Now, with everything setup, any device, such as a tablet or phone can connect to the questionnaire
 2. In the device, head to network settings and find the "covid19indigenous" router in the list, and connect
 3. Once connected, in the device's web browser, enter "survey.ca" and the questionnaire will load!
   
 ## ACCESSING THE DASHBOARD   
+### The Dashboard is where questionnaire results are accessed
 1. Simply head to this URL in your browser: [http://localhost/dashboard/pages](http://localhost/dashboard/pages)
 2. For ease of use, you can bookmark both the Questionnaire ([survey.ca](survey.ca)) and the Dashboard (http://localhost/dashboard/pages) in your browser
