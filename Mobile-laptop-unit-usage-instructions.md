@@ -12,3 +12,5 @@
 ## ACCESSING THE DASHBOARD   
 1. Simply head to this URL in your browser: [http://localhost/dashboard/pages](http://localhost/dashboard/pages)
 2. For ease of use, you can bookmark both the Questionnaire ([survey.ca](survey.ca)) and the Dashboard (http://localhost/dashboard/pages) in your browser
+### Adding new users
+### Creating new questionnaires
