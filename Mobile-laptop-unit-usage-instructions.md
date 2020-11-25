@@ -16,6 +16,6 @@
 * Head to the Regions tab, and look for your region... if it's not there, click the 'Add region' button to add a new one
 ### Second, add your community
 * Head to the Communities tab, and look for your community... if it's not there, click the 'Add community' button to add a new one, making sure to select your Region when prompted
-* Adding a community will prompt you to add the "code" for the community... this code will prefix the people codes (ie, it will show up in the full person code as <community code>-<person code>
+* Adding a community will prompt you to add the "code" for the community... this code will prefix the people codes, ie, it will show up in the full person code as (community code)-(person code)
 ### Adding new users
 ### Creating new questionnaires
