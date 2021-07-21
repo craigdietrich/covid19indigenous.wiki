@@ -30,7 +30,7 @@
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
 4. In Chrome, head to http://localhost/phpmyadmin
 5. In phpMyAdmin, click the "Databases" tab, then create a new database named "covid19indigenous"
-6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder (or the USB drive) ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
+6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (or Choose File, depending on the browser... the goal is to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
 7. In Chrome, open a new tab and enter "localhost" as the URL .. you should see the questionnaire load! 
 
 ## SETUP WRT56GL ROUTER
