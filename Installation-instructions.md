@@ -32,6 +32,7 @@
 5. In phpMyAdmin, click the "Databases" tab, then create a new database named "covid19indigenous"
 6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (or Choose File, depending on the browser... the goal is to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
 7. In Chrome, open a new tab and enter "localhost" as the URL .. you should see the questionnaire load! 
+8. Head to http://localhost/dashboard .. this is the Dashboard!  Bookmark and create shortcut links on the Desktop.
 
 ## SETUP WRT56GL ROUTER
 ### Goal: Configure the router so that any connected device can enter "survey.ca" into their web browser and it will bring up the Questionnaire
