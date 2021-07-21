@@ -20,7 +20,7 @@
 10. Back in the Explorer window, go back one folder (to the "xampp" folder) then right-click on "xampp_control.exe" (if ".exe" is hidden, right-click on the Application) and click "Run as administrator" .. this will re-open the control panel in administrator mode
 11. With administrator mode active, there will be checkboxes on the far left that can be clicked on (green) and off (red), to run their programs as services ... click the checkboxes next to Apache and MySQL to ON (run as a service)
 12. Close the control panel and restart windows
-13. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will now bring up the Xampp info page (if it doesn't, it means that Apache and MySQL aren't running as a service from the previous steps)
+13. Once restarted, head back to Edge then type in "localhost" into the browser bar, this will now bring up the Xampp info page. If it doesn't, it means that Apache and MySQL aren't running as a service from the previous steps. INSTRUCTIONS COMING SOON.
 14. Due to some inconsistencies with Microsoft Edge, it's best to move forward with Chrome. You can google search for 'chrome' and download it, and set it as the default browser.
 
 ## INSTALL QUESTIONNAIRE SOFTWARE
