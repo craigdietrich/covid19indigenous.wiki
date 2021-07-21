@@ -13,7 +13,7 @@
 4. Back in Microsoft Edge, click on Edge's upper-right menu, then Downloads .. double click on the XAMPP download
 5. Follow the XAMPP installer instructions
 6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
-   and public) then click "Allow Access"
+   and public) then click "Allow Access" .. OR .. XAMPP will display an alert that User Account Control (UAC) is on and needs to be turned off. If this latter message, make a note of this to come back to.
 7. Once installed, XAMPP will automatically open its control panel .. go ahead and close this
 8. Click to open an Explorer window (in the taskbar), then navigate to "This PC" -> "Local Disk (C:)" -> "xampp"
 9. Click to open the "php" folder, then find and open "php.ini" (it should open in Notepad) .. Enter "Ctrl-F" (find) and search for "post_max_size" which will be on a line on its own and should have a default value of "post_max_size=8M" .. change this to "post_max_size=256M" .. then, do the same for "upload_max_filesize" changing its value to "upload_max_filesize=256M" .. save the file and close
