@@ -9,7 +9,7 @@
 1. Open Microsoft Edge, google search for "XAMPP" .. click the first result
 2. On the XAMPP page, click the "XAMPP for Windows" download -- let automatically download
 3. Windows won't let the app install on its own, due to the default "S mode" .. follow the on-screen instructions
-   to download the disable S mode app from the Microsoft Store .. once it is downloaded, S mode will be turned off 
+   to download the disable S mode app from the Microsoft Store (you may need to click 'learn more >' to get to the disable S mode app).. once it is downloaded, S mode will be turned off 
 4. Back in Microsoft Edge, click on Edge's upper-right menu, then Downloads .. double click on the XAMPP download
 5. Follow the XAMPP installer instructions
 6. At some point Windows will pop up a screen asking for Firewall settings for XAMPP .. click both checkboxes ON (private
