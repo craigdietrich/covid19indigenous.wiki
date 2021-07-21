@@ -28,7 +28,7 @@
 1. Open up an Explorer window then in the left-side menu click "This PC" > "Local Disk (C:)" > "xampp"
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up, delete everything inside of it, then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and two files, "index.php" and "covid19indigenous.sql"
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
-4. In Chrome, head to http://localhost/dashboard, to open the Xampp Dashboard, then click on "phpMyAdmin"
+4. In Chrome, head to http://localhost/phpmyadmin
 5. In phpMyAdmin, click the "Databases" tab, then create a new database named "covid19indigenous"
 6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder (or the USB drive) ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
 7. In Chrome, open a new tab and enter "localhost" as the URL .. you should see the questionnaire load! 
