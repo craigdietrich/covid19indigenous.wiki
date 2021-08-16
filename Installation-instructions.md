@@ -38,7 +38,7 @@
 ### Goal: Configure the router so that any connected device can enter "survey.ca" into their web browser and it will bring up the Questionnaire
 1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download)
 2. Connect to the router (it'll be an open network named "linksys")
-3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel. Login using the username <blank> and the password "admin".
+3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel. Login with a blank/empty username and the password "admin".
 4. Click on "Administration" > "Firmware Upgrade", then choose the firmware file (from step 1) to upload into the system
 5. Click Update and the system will install the new firmware and reset, which will take about a minute
 6. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
