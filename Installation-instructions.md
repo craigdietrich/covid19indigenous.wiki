@@ -41,7 +41,7 @@
 3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel. Login with a blank/empty username and the password "admin".
 4. Click on "Administration" > "Firmware Upgrade", then choose the firmware file (from step 1) to upload into the system
 5. Click Update and the system will install the new firmware and reset, which will take about a minute
-6. Once finished, in Chrome, head back to 192.168.1.1, now the control panel will be completely different (themed red and named "Tomato")
+6. Once finished, in Chrome, head back to 192.168.1.1 ... it will likely ask for a new username and password, which is "admin" for *both* the username and password ... once logged in now the control panel will be completely different (themed red and named "Tomato")
 7. Click "Basic" > "Network" and at the bottom change the "SSID" to "covid19indigenous" and "security" to "disabled"
 7. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
 8. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
