@@ -29,7 +29,7 @@
 2. Inside the "xampp" folder will be a "htdocs" folder, open this up, delete everything inside of it, then copy the contents of the USB drive into it. The result should be that the "htdocs" folder has three folders inside of it: "dashboard", "questionnaire", and "uploads", and two files, "index.php" and "covid19indigenous.sql"
 3. Right-click the "uploads" folder and click "Create shortcut", then move the new shortcut folder to the desktop (this will make it easier to get to the uploads folder later on, for example to find the ZIP file that the export feature produces)
 4. In Chrome, head to http://localhost/phpmyadmin
-5. In phpMyAdmin, click the "Databases" tab, then create a new database named "covid19indigenous"
+5. In phpMyAdmin, click the "Databases" tab, then create a new database named "ourdataindigenous"
 6. After the new database is created, phpMyAdmin will land you in the new database's "Structure" tab ... go ahead an click the "Import" tab ... in the Import tab, choose Browse (or Choose File, depending on the browser... the goal is to open a file) and select "covid19indigenous.sql" from the C:\xampp\htdocs folder ... then click "Go" at the bottom of the page ... this will load the database structure, which you will see on the left
 7. In Chrome, open a new tab and enter "localhost" as the URL .. you should see the questionnaire load! 
 8. Head to http://localhost/dashboard/pages .. this is the Dashboard!  Bookmark and create shortcut links on the Desktop.
@@ -42,7 +42,7 @@
 4. Click on "Administration" > "Firmware Upgrade", then choose the firmware file (from step 1) to upload into the system
 5. Click Update and the system will install the new firmware and reset, which will take about a minute
 6. Once finished, in Chrome, head back to 192.168.1.1 ... it will likely ask for a new username and password, which is "admin" for *both* the username and password ... once logged in now the control panel will be completely different (themed red and named "Tomato")
-7. Click "Basic" > "Network" and at the bottom change the "SSID" to "covid19indigenous" and "security" to "disabled"
+7. Click "Basic" > "Network" and at the bottom change the "SSID" to "ourdataindigenous" and "security" to "disabled"
 7. Click "Status" > "Device List" and find your computer in the list, and make note of its IP address (something like, "192.168.1.138")
 8. Click "Advanced" > "DHCP / DNS", then, in the big "Dnsmasq" text box enter the following (replacing the IP address with the one from above):  
 `local-ttl=1`   
