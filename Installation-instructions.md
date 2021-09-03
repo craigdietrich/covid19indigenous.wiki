@@ -36,7 +36,7 @@
 
 ## SETUP WRT56GL ROUTER
 ### Goal: Configure the router so that any connected device can enter "survey.ca" into their web browser and it will bring up the Questionnaire
-1. Download the Tomato firmware file: [Tomato_1_28.7z](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_27/Tomato_1_27.7z/download) ... find the file in FIle Explorer, open it up, and copy "WRT54G_WRT54GL.bin" ... then paste that file back in the Downloads folder so you have easy access to it
+1. Download the Tomato firmware file: [Tomato_1_28.zip](https://sourceforge.net/projects/tomatofirmware/files/tomato/1_28/Tomato_1_28.zip/download) ... it's a ZIP file containing many files inside of it, you'll want to open it up and look for "WRT54G_WRT54GL.bin" then take that file and move it itself to the Downloads folder ... meaning, you want to move "WRT54G_WRT54GL.bin" out of the ZIP file and into the Downloads folder so you can access it below
 2. Connect to the router (it'll be an open network named "linksys")
 3. In Chrome, head to the URL 192.168.1.1, this will bring up the linksys control panel. Login with a blank/empty username and the password "admin".
 4. Click on "Administration" > "Firmware Upgrade", then choose the firmware file (from step 1) to upload into the system
