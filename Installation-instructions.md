@@ -54,6 +54,11 @@
 1. Now, with everything setup, any device, such as a tablet or phone can connect to the questionnaire
 2. In the device, head to network settings and find the "covid19indigenous" router in the list, and connect
 3. Once connected, in the device's web browser, enter "survey.ca" and the questionnaire will load!
+### If entering "survey.ca" doesn't work, try disabling the laptop's firewall settings
+1. Click on the internet icon in the bottom right of the screen... a list will appear... find "ourdataindigenous" and click on properties
+2. A new window will open... in this window under "Network Profile" click the checkbox next to private
+3. Underneath there is a link that says "configure firewall and security settings", click it
+4. A pop up window will appear, click yes... a new window will appear... in this new window turn "Private Network" to off.
   
 ## ACCESSING THE DASHBOARD   
 ### The Dashboard is where questionnaire results are accessed
